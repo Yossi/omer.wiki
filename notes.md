@@ -1,1 +1,1 @@
-good hebrew character picker http://people.w3.org/rishida/scripts/pickers/hebrew/
+good hebrew character picker https://r12a.github.io/pickers/hebrew/
